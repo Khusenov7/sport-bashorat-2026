@@ -714,22 +714,22 @@ Enable-ScheduledTask -TaskName "SportEhtiyojBashorati"
 
 ### 14.8.  Task Scheduler oynasidan skrinshotlar
 
-**1. Avtomatlashtirilgan vazifalar ro‘yxati**
+**1. Avtomatlashtirilgan vazifalar ro‘yxati:**
 SportEhtiyojBashorati vazifasining Task Scheduler kutubxonasida mavjudligi va holati.
 
 ![Task Scheduler vazifalar ro‘yxati](screenshots/01_task_scheduler.jpg)
 
-**2. Vazifa sozlamalari**
+**2. Vazifa sozlamalari:**
 Vazifaning umumiy xususiyatlari va konfiguratsiyasi.
 
 ![Vazifa sozlamalari](screenshots/02_task_properties.jpg)
 
-**3. Bashoratni ishga tushirish jadvali**
+**3. Bashoratni ishga tushirish jadvali:**
 Bashorat dasturining har kuni soat 06:00 da avtomatik ishga tushish jadvali.
 
 ![Ishga tushish jadvali](screenshots/03_task_trigger.jpg)
 
-**4. Vazifaning bajarilish natijasi**
+**4. Vazifaning bajarilish natijasi:**
 Oxirgi ishga tushirish vaqti va bajarilish natijasi (0 yoki 0x0 — muvaffaqiyatli bajarilgan).
 
 ![Muvaffaqiyatli bajarilish](screenshots/04_task_result.jpg)
