@@ -1,0 +1,25 @@
+﻿# Python
+venv/
+__pycache__/
+*.py[cod]
+
+# Maxfiy sozlamalar
+.env
+.env.*
+
+# Database backups
+*.sql
+*.dump
+
+# Dashboard backups
+*.zip
+
+# Generated files
+sport_ehtiyoj_qizil_yashil.html
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
